@@ -1,4 +1,5 @@
 <!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>راہگیر ڈائری</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a3a21"><link rel="icon" href="icon-192.png"><script src="native-shim.js"></script>
 <meta name="claude:search" content="Rahgeer Diary (راہگیر ڈائری) is an Urdu personal diary app prototype. People keep tasks, accounts with a calculator, notes, reminders and household records, each stamped with Gregorian, Hijri and Bikrami dates. Green and gold design with animated 3D buttons, similar to a daily planner or organiser.">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -262,4 +263,4 @@ mod('vet','مویشی کی صحت','بیماریاں، علاج، ٹوٹکے','�
 (()=>{const m=App.mods.find(x=>x.id=='vet'),o=m.render;m.render=el=>{const z=document.createElement('div'),w=document.createElement('div');el.append(z,w);z.innerHTML=`<div class='card' style='background:#ffe9d6'><b>⚠ ضروری</b><br>یہ عمومی معلومات ہیں، ڈاکٹر کا نعم البدل نہیں۔ دوا کی مقدار خود طے نہ کریں، اینٹی بائیوٹک صرف ڈاکٹر کے کہنے پر دیں۔ وبائی مرض کا شبہ ہو تو محکمہ لائیو اسٹاک کو اطلاع دیں۔ جانور کا نام، علامت یا بیماری نیچے تلاش میں لکھیں۔<br><button class='bk' id='vr'>♻ اصل معلومات بحال کریں</button></div>`;o(w);z.querySelector('#vr').onclick=()=>{seed(true);toast('♻ بحال ہو گیا');App.open('vet')}}})();
 </script>
 <!--MODULES_END-->
-<script>App.home()</script></body></html>
+<script>App.home()</script><script>try{if('serviceWorker' in navigator&&location.protocol.indexOf('http')==0)navigator.serviceWorker.register('sw.js')}catch(e){}</script></body></html>
